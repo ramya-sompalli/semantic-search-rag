@@ -10,7 +10,8 @@ from utils import load_pickle
 from groq import Groq
 from dotenv import load_dotenv
 import os
-
+from download_data import setup
+setup()
 # ── Config ────────────────────────────────────────
 load_dotenv()
 groq_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
