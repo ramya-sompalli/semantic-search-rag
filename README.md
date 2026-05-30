@@ -2,8 +2,6 @@
 
 An end-to-end semantic search engine that understands the **meaning** of your query — not just keywords — and generates natural language answers using a RAG pipeline.
 
-🚀 **Live Demo:** [Click here to try it](https://semantic-search-rag-jv9igqhu5q9rhw3qzbtt3u.streamlit.app)
-
 ---
 
 ## 📌 What it does
